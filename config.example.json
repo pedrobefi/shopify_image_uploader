@@ -1,0 +1,58 @@
+{
+  "_comentario": "Arquivo de configuração para o Shopify Image Uploader",
+  "_instrucoes": "1. Copie este arquivo para 'config.json' 2. Configure seus dados 3. Adicione config.json ao .gitignore",
+  
+  "shopify": {
+    "_comentario": "Configurações da API do Shopify",
+    "shop_url": "sua-loja.myshopify.com",
+    "access_token": "seu-token-de-acesso-aqui",
+    "api_version": "2023-10"
+  },
+  
+  "files": {
+    "_comentario": "Configurações de arquivos",
+    "spreadsheet_path": "caminho/para/sua/planilha.xlsx"
+  },
+  
+  "rate_limiting": {
+    "_comentario": "Configurações de velocidade e rate limiting",
+    "request_delay": 2.0,
+    "batch_delay": 30.0,
+    "batch_size": 3,
+    "_nota": "batch_size menor para uploads de imagem (mais pesados)"
+  },
+  
+  "processing": {
+    "_comentario": "Configurações de processamento",
+    "replace_existing": true,
+    "keep_first_image": false,
+    "validate_urls": true,
+    "start_from": 0,
+    "_explicacao_replace": "true = substitui imagens existentes, false = adiciona novas",
+    "_explicacao_keep_first": "true = mantém primeira imagem ao substituir, false = remove todas",
+    "_explicacao_validate": "true = valida URLs antes do upload (recomendado)",
+    "_explicacao_start_from": "linha para começar o processamento (útil para retomar uploads)"
+  },
+  
+  "logs": {
+    "_comentario": "Configurações de logging (futuro)",
+    "enable_file_logging": false,
+    "log_level": "INFO",
+    "log_file": "shopify_uploader.log"
+  },
+  
+  "spreadsheet": {
+    "_comentario": "Configurações da planilha",
+    "sku_column": "SKU",
+    "auto_detect_image_columns": true,
+    "image_column_keywords": ["url", "imagem", "image", "foto", "photo"],
+    "_nota": "Colunas são detectadas automaticamente pelos keywords"
+  },
+  
+  "safety": {
+    "_comentario": "Configurações de segurança",
+    "require_dry_run_first": true,
+    "max_images_per_product": 10,
+    "timeout_seconds": 30
+  }
+}

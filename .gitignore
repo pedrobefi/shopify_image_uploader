@@ -1,0 +1,63 @@
+# Arquivo de configuração com dados sensíveis
+config.json
+
+# Planilhas com dados dos produtos
+*.xlsx
+*.xls
+*.csv
+
+# Logs
+*.log
+logs/
+
+# Ambiente Python
+venv/
+env/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+pip-log.txt
+pip-delete-this-directory.txt
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Sistema operacional
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Arquivos temporários
+*.tmp
+*.temp
+temp/
+
+# Credenciais e chaves
+.env
+*.key
+*.pem
+secrets.txt
+
+# Cache
+.cache/
+*.cache
+
+# Testes
+test_results/
+coverage/
+.coverage
+.pytest_cache/
+
+# Documentação gerada
+docs/_build/
+site/
